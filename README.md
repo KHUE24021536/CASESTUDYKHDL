@@ -5,8 +5,8 @@ Case study phân tích hành vi cá cược thể thao bằng Python trên bộ 
 
 | Thành viên | Vai trò chính | Tỷ lệ đóng góp |
 |---|---|---|
-| `[Nguyễn Minh Khuê]` | `[EDA, modeling, viết báo cáo]` | `[70%]` |
-| `[Lê Thành Long]` | `[tiền xử lý, slide]` | `[30%]` |
+| `Nguyễn Minh Khuê` | `EDA, modeling, viết báo cáo` | `70%` |
+| `Lê Thành Long` | `tiền xử lý, slide` | `30%` |
 
 
 ## 1. Tổng quan dự án
